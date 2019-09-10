@@ -1,1 +1,1 @@
-Welcome to the werewolf wiki!
+# Welcome to the werewolf wiki!

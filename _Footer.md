@@ -1,1 +1,1 @@
-Hello
+This wiki is under construction 🏗. If you want a bigger wiki, check out 

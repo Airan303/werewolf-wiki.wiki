@@ -1,4 +1,4 @@
 # Welcome to the werewolf wiki!
-This wiki will be used to store roles, villages, strategies and played games to do with werewolf!
+This wiki is all about the game werewolf. I hope you enjoy werewolf, because if you don’t, you probably won’t go on this site again for the rest of your life!
 ## What is this wiki for?
-This wiki is for playing the game werewolf. For the rules, take a look at the rules page. For more info look at [this Wikipedia article ](https://en.m.wikipedia.org/wiki/Mafia_(party_game))
+This wiki is for storing roles, villages, strategies variations and played games of the game werewolf. For the rules, take a look at the rules page. For more info look at [this Wikipedia article ](https://en.m.wikipedia.org/wiki/Mafia_(party_game))

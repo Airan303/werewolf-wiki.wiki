@@ -1,1 +1,1 @@
-This wiki is under construction 🏗. If you want a bigger wiki, check out [the werewolf village wiki ]https://github.com/werewolfvillage/wiki/wiki
+This wiki is under construction 🏗. If you want a bigger wiki, check out [the werewolf village wiki ](https://github.com/werewolfvillage/wiki/wiki)

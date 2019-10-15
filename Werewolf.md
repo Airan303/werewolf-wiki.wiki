@@ -6,4 +6,4 @@ Aliases | Wolf, mafioso, goon, assassin
  Seen to the seer as a werewolf? | yes 
  Designer | Dimitri Davidoff/ Andrew Plotkin 
  night active? | yes 
- Value | -6
+ Value | -6 

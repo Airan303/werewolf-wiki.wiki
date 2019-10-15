@@ -3,7 +3,7 @@
 --- | ---
 Aliases | citizen, townie 
  Alignment  | team good 
- Werewolf? | no 
+ Seen to the seer as a werewolf? | no 
  Designer | Dimitri Davidoff/ Andrew Plotkin 
  night active? | no 
  

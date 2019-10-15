@@ -1,7 +1,7 @@
 
  Question | Answer
 --- | ---
-Aliases | Wolf 
+Aliases | Wolf, mafioso, goon, assassin 
  Alignment  | team evil, max. evil
  Seen to the seer as a werewolf? | yes 
  Designer | Dimitri Davidoff/ Andrew Plotkin 

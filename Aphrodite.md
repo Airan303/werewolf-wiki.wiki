@@ -5,6 +5,6 @@ Question | Answer
 Aliases |  
  Alignment  | team neutral 
  Seen to the seer as a werewolf? | no 
- Designer | Dimitri Davidoff/ Andrew Plotkin 
+ Designer | James English, Aaron Newman
  night active? | no 
- Value | +1 
+ Value | -5

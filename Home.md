@@ -4,3 +4,4 @@ This wiki is all about the game werewolf. I hope you enjoy werewolf, because if 
 This wiki is for storing roles, villages, strategies variations and played games of the game werewolf. For the rules, take a look at the rules page. For more info look at [this Wikipedia article ](https://en.m.wikipedia.org/wiki/Mafia_(party_game))
 ## Stub pages
 These are pages that need sorting out:
+The amnesiac, Aphrodite, Augur, Augur inverse, Angry villager, Rules, seer, villager, werewolf

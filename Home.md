@@ -7,6 +7,7 @@ These are pages that need sorting out:
 The amnesiac, Aphrodite, Augur, Augur inverse, Angry villager, Rules, seer, villager, werewolf
 ## Roles
 
+
 ## Strategy
 
 ## Villages

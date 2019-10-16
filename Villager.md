@@ -8,4 +8,5 @@ Aliases | citizen, townie
  Designer | Dimitri Davidoff/ Andrew Plotkin 
  night active? | no 
  Value | +1 
+ Role type | unpowered 
  

@@ -1,5 +1,6 @@
-
- Question | Answer
+_‘protect the village’_
+ 
+Question | Answer
 --- | ---
 Aliases | citizen, townie 
  Alignment  | team good 

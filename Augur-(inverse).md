@@ -8,3 +8,4 @@ Aliases |
  Designer | Werewolf for telegram 
  night active? | yes 
  Value | N/A
+ Role type | investigative 

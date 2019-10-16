@@ -2,10 +2,10 @@
 
 # Play
 
-##Night Phase 
+## Night Phase 
 
-##Day Phase 
+## Day Phase 
 
 ## Winning
 
-##Variants
+# Variants

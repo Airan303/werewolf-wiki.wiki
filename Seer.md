@@ -7,3 +7,4 @@ Aliases | fortune teller, cop, investigator, sheriff
  Designer | Dimitri Davidoff/ Andrew Plotkin 
  night active? | yes
  Value | +7 
+ Role type | investigative 

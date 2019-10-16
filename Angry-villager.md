@@ -8,3 +8,4 @@ Aliases |
  Designer | Boardgamegeek user
  night active? | no 
  Value | +1 
+ Role type | negative utility 

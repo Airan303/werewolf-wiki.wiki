@@ -8,3 +8,4 @@ Aliases | drunk
  Designer | Ted Aspach
  night active? | on the 3rd night
  Value | N/A 
+ Role type | power-gaining

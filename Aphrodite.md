@@ -8,3 +8,4 @@ Aliases |
  Designer | James English, Aaron Newman
  night active? | no 
  Value | -5
+ Role type | alignment changing, killing 

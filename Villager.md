@@ -11,7 +11,7 @@ Aliases | citizen, townie
  Role type | unpowered 
 
 ## Description 
-Each day the villager wakes up, and tries to lynch a werewolf. (It has no special abilities).
+Each day the villager wakes up, and tries to lynch a werewolf using his vote. (It has no special abilities). Sometimes, if Team good is referred to the villager team, they are sometimes called vanillagers to avoid confusion.
 ## Variations
  ## Use and balance
 ## Playing advice

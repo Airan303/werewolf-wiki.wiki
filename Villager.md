@@ -11,5 +11,8 @@ Aliases | citizen, townie
  Role type | unpowered 
 
 ## Description 
-Each day you wake up, and try to lynch a werewolf. (You have no special abilities).
- 
+Each day the villager wakes up, and tries to lynch a werewolf. (It has no special abilities).
+## Variations
+ ## Use and balance
+## Playing advice
+## 

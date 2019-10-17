@@ -13,3 +13,6 @@ These are pages that need sorting out:
 ## Villages
 
 ## Games
+
+## Thank you 
+To Dimitri Davidoff, Andrew Plotkin, board game geek, werewolf.chat, tgwerewolf.com, werewolf-the-game.fandom.com, wired, pandoraonline.net, werewolf-online.fandom.com, mafiascum.net, the werewolf village wiki on github, Mafiauniverse.com, Wikipedia, geek and sundry, and the creators of every commercial werewolf/mafia game out there, including, but not limited to: lupus in Tabula, werewolves of miller’s hollow and ultimate werewolf.

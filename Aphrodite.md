@@ -8,4 +8,4 @@ Aliases |
  Designer | James English, Aaron Newman
  night active? | no 
  Value | -5
- Role type | alignment changing, killing 
+ Role type | alignment changing, [killing](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)

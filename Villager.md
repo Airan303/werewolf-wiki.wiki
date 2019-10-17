@@ -9,4 +9,7 @@ Aliases | citizen, townie
  night active? | no 
  Value | +1 
  Role type | unpowered 
+
+## Description 
+Each day you wake up, and try to lynch a werewolf. (You have no special abilities).
  

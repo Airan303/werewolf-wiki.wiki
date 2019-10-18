@@ -9,3 +9,9 @@ Aliases | drunk
  night active? | on the 3rd night
  Value | N/A 
  Role type | power-gaining
+## Description 
+the amnesiac is a villager up to night 3 when he learns his real role (which is usually already known to the moderator).
+## Variations
+ ## Use and balance
+## Playing advice
+## 

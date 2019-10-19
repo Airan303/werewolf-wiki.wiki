@@ -6,6 +6,6 @@ Aliases |
  Alignment  | team neutral 
  Seen to the seer as a werewolf? | no 
  Designer | James English, Aaron Newman
- night active? | no 
+ night active? | first night
  Value | -5
  Role type | alignment changing, [killing](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)

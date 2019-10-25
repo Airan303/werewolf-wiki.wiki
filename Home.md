@@ -1,5 +1,5 @@
 # Welcome to the werewolf wiki!
-This wiki is all about the game werewolf. I hope you enjoy werewolf, because if you don’t, you probably won’t go on this site again for the rest of your life!
+This wiki is all about the game werewolf, also known as mafia and town of Salem . I hope you enjoy werewolf, because if you don’t, you probably won’t go on this site again for the rest of your life!
 ## What is this wiki for?
 This wiki is for storing roles, villages, strategies, variations and played games of the game werewolf. For the rules, take a look at the rules page. For more info look at [this Wikipedia article ](https://en.m.wikipedia.org/wiki/Mafia_(party_game)).
 ## Stub pages
@@ -16,4 +16,4 @@ These are pages that need sorting out:
 ## Games
 
 ## Thank you 
-To Dimitri Davidoff, Andrew Plotkin, board game geek, werewolf.chat, tgwerewolf.com, werewolf-the-game.fandom.com, wired, pandoraonline.net, werewolf-online.fandom.com, mafiascum.net, the werewolf village wiki on github, Mafiauniverse.com, Wikipedia, geek and sundry, and the creators of every commercial werewolf/mafia game out there, including, but not limited to: lupus in Tabula, werewolves of miller’s hollow and ultimate werewolf.
+To Dimitri Davidoff, Andrew Plotkin, board game geek, werewolf.chat, tgwerewolf.com, werewolf-the-game.fandom.com, wired, pandoraonline.net, werewolf-online.fandom.com, mafiascum.net, the werewolf village wiki on github, Mafiauniverse.com, Wikipedia, geek and sundry, werewolvesofthedarkarts.com, and the creators of every commercial werewolf/mafia game out there, including, but not limited to: lupus in Tabula, werewolves of miller’s hollow and ultimate werewolf.

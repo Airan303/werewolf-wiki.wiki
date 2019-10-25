@@ -14,5 +14,6 @@ Aliases | citizen, townie, vanillager
 Each day the villager wakes up, and tries to lynch a werewolf using his vote. (It has no special abilities). Sometimes, if Team good is referred to the villager team, they are sometimes called vanillagers to avoid confusion.
 ## Variations
  ## Use and balance
+At least a third of the players in a werewolf game should be villagers, or some other role, to allow the werewolves to blend in with the villagers. If there are too many special roles, the village can massclaim and easily find the werewolves.
 ## Playing advice
 ## 

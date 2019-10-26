@@ -11,10 +11,10 @@ Aliases |
 
 ## Description
 
-Each night the angel of death wakes up. He picks a target. The werewolves only eliminate that player if they pick the same target. The angel of death doesn’t know who the werewolves are and vice versa. He doesn’t count for werewolf parity.
+Each night the angel of death wakes up. He picks a player. The werewolves only eliminate if they pick the same player. The angel of death doesn’t know who the werewolves are and vice versa. He doesn’t count for werewolf parity.
 
 ## Variations
-
+The angel of death could pick more than one player, which makes it easier for the werewolves to eliminate someone.
 ## Use and balance
 
 ## Playing advice

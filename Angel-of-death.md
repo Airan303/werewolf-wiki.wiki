@@ -18,3 +18,5 @@ Each night the angel of death wakes up. He picks a target. The werewolves only e
 ## Use and balance
 
 ## Playing advice
+## Villages used in
+## Games used in 

@@ -17,7 +17,9 @@ These are pages that need sorting out:
 ### N
 [Negative utility roles](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
 ### T
-[team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles)
+[Team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles)
+### V
+[Voting roles](https://github.com/Airan303/werewolf-wiki/wiki/Voting-roles)
 
 ## Strategy
 ### M

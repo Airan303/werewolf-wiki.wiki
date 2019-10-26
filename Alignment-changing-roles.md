@@ -1,4 +1,4 @@
 # Description 
 These are roles that can change their or other players alignment.
 ### A 
-[Amnesiac]
+[Amnesiac](https://github.com/Airan303/werewolf-wiki/wiki/Amnesiac)

@@ -7,7 +7,7 @@ Aliases |
  Designer | Boardgamegeek user
  night active? | yes 
  Value | 
- Role type | [killing](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles), negative utility 
+ Role type | [killing](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles), [negative utility](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
 
 ## Description
 

@@ -4,7 +4,7 @@ This wiki is all about the game werewolf, also known as mafia and town of Salem 
 This wiki is for storing roles, villages, strategies, variations and played games of the game werewolf. For the rules, take a look at the rules page. For more info look at [this Wikipedia article ](https://en.m.wikipedia.org/wiki/Mafia_(party_game)).
 ## Stub pages
 These are pages that need sorting out:
-[Amnesiac](https://github.com/Airan303/werewolf-wiki/wiki/Amnesiac), [Aphrodite](https://github.com/Airan303/werewolf-wiki/wiki/Aphrodite), [Augur](https://github.com/Airan303/werewolf-wiki/wiki/Augur), [Augur inverse](https://github.com/Airan303/werewolf-wiki/wiki/Augur-(inverse)), [Angry villager](https://github.com/Airan303/werewolf-wiki/wiki/Angry-villager), [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules), [seer](https://github.com/Airan303/werewolf-wiki/wiki/Seer), [villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf)
+[Amnesiac](https://github.com/Airan303/werewolf-wiki/wiki/Amnesiac), [Aphrodite](https://github.com/Airan303/werewolf-wiki/wiki/Aphrodite), [Augur](https://github.com/Airan303/werewolf-wiki/wiki/Augur), [Augur inverse](https://github.com/Airan303/werewolf-wiki/wiki/Augur-(inverse)), [Angry villager](https://github.com/Airan303/werewolf-wiki/wiki/Angry-villager), [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules), [seer](https://github.com/Airan303/werewolf-wiki/wiki/Seer),[team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles), [villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf)
 ## Roles
 ### A
 [Alignment changing roles](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)
@@ -12,6 +12,8 @@ These are pages that need sorting out:
 [Killing roles](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
 ### N
 [Negative utility roles](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
+### T
+[team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles)
 
 ## Strategy
 ### M

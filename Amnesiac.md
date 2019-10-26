@@ -14,4 +14,5 @@ the amnesiac is a villager up to night 3 when he learns his real role (which is 
 ## Variations
  ## Use and balance
 ## Playing advice
-## 
+## Villages used in
+## Games used in

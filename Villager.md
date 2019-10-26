@@ -16,5 +16,9 @@ Each day the villager wakes up, and tries to lynch a werewolf using his vote. (I
  ## Use and balance
 At least a third of the players in a werewolf game should be villagers, or some other role, to allow the werewolves to blend in with the villagers. If there are too many special roles, the village can massclaim and easily find the werewolves.
 ## Playing advice
+A villager is the staple role in most games, and it’s gain to it’s team is entirely dependent on the player. 
+
+
+
 ## Villages used in
 ## Games used in

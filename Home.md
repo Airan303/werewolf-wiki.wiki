@@ -8,6 +8,8 @@ These are pages that need sorting out:
 ## Roles
 ### K
 [Killing roles](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
+### N
+[Negative utility roles](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
 
 ## Strategy
 ### M

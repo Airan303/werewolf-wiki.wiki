@@ -5,6 +5,10 @@ This wiki is for storing roles, villages, strategies, variations and played game
 ## Stub pages
 These are pages that need sorting out:
 [Amnesiac](https://github.com/Airan303/werewolf-wiki/wiki/Amnesiac), [Aphrodite](https://github.com/Airan303/werewolf-wiki/wiki/Aphrodite), [Augur](https://github.com/Airan303/werewolf-wiki/wiki/Augur), [Augur inverse](https://github.com/Airan303/werewolf-wiki/wiki/Augur-(inverse)), [Angry villager](https://github.com/Airan303/werewolf-wiki/wiki/Angry-villager), [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules), [seer](https://github.com/Airan303/werewolf-wiki/wiki/Seer),[team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles), [villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf)
+## Moderating articles and rules
+### R
+[Rules]()
+
 ## Roles
 ### A
 [Alignment changing roles](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)

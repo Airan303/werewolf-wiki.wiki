@@ -1,4 +1,4 @@
 # Description
 Lynch-or-Lose, or LyLo, is a game state wherein team good must lynch a werewolf  during the present Day phase or they will lose the game because then there will be parity. It is also called Lynch-right-or-lose.
-It is generally easy to tell when a game is in LyLo because there will only be one more Non-Wolf  player alive than the number of werewolves. For instance, if there are five players alive and two of them are werewolves (thus three of them are not werewolves), the game is in LyLo. This can be adjusted for the presence of multiple killing groups, but the premise remains the same.
+It is generally easy to tell when a game is in LyLo because there will only be one more Non-Wolf  player alive than the number of werewolves. For instance, if there are five players alive and two of them are werewolves (thus three of them are not werewolves), the game is in LyLo.
 See also [MyLo]().

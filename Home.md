@@ -9,7 +9,7 @@ These are pages that need sorting out:
 ### R
 [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules)
 ## Glossary
-[Glossary]()
+[Glossary](https://github.com/Airan303/werewolf-wiki/wiki/Glossary)
 ## Roles
 ### A
 [Alignment changing roles](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)

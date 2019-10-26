@@ -10,6 +10,8 @@ These are pages that need sorting out:
 [Killing roles](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
 
 ## Strategy
+### M
+[Massclaim](https://github.com/Airan303/werewolf-wiki/wiki/Massclaiming)
 
 ## Villages
 

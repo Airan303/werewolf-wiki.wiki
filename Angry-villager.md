@@ -8,4 +8,4 @@ Aliases |  Blacksmith
  Designer | Boardgamegeek user
  night active? |  first night
  Value | +1 
- Role type | voting 
+ Role type | [voting](https://github.com/Airan303/werewolf-wiki/wiki/Voting-roles)

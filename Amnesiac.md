@@ -17,6 +17,8 @@ The moderator could potentially mix it up a bit by having the amnesiac’s actua
 The amnesiac could be made more potent/less potent by changing the night the amnesiac gains their role. Examples could include: having it on the second night, the fourth night, the xth night (with x being the number of werewolves) etc...
  ## Use and balance
 The amnesiac is a way of making night active roles less powerful, as they have less opportunity to use their powers. Here is a rule of thumb for finding the value of an amnesiac. If the actual role is night active then value is of the actual role minus two (if the value of the actual role is positive) to a limit of a value of one  or plus two (if the value of the actual role is negative) to a limit of a value of minus one.
+
+The amnesiac isn’t compatible with some roles that will die or win before the third night. E.g [Tanner]() and [Old man](). If a moderator wants to include these as an amnesiac, they must change the rules
 ## Playing advice
 ## Villages used in
 ## Games used in

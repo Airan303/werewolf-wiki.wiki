@@ -8,7 +8,7 @@ Aliases | drunk
  Designer | Ted Alspach
  night active? | on the 3rd night
  Value | N/A 
- Role type | power-gaining, [alignment changing](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)
+ Role type | [power-gaining](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles), [alignment changing](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)
 ## Description 
 the amnesiac is a villager up to night 3 when he learns his real role (which is usually already known to the moderator).
 ## Variations

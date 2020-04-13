@@ -8,4 +8,4 @@ Aliases |
  Designer | Airan303 inspiration from  augur (inverse)
  night active? | yes 
  Value | N/A 
- Role type | investigative 
+ Role type | [investigative](https://github.com/Airan303/werewolf-wiki/wiki/Investigative-roles)

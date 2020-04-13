@@ -7,4 +7,4 @@ Aliases | Wolf, mafioso, goon, assassin
  Designer | Dimitri Davidoff/ Andrew Plotkin 
  night active? | yes 
  Value | -6 
- Role type | killing
+ Role type | [killing](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)

@@ -7,7 +7,7 @@ Aliases | drunk
  Seen to the seer as a werewolf? | Variable 
  Designer | Ted Alspach
  night active? | on the 3rd night
- Value | N/A 
+ Value | See use and balance below
  Role type | [power-gaining](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles), [alignment changing](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)
 ## Description 
 the amnesiac is a villager up to night 3 when he learns his real role (which is usually already known to the moderator). The amnesiac is seen by the seer as their actual role (the role they gain on the 3rd night).
@@ -16,6 +16,7 @@ The moderator could potentially mix it up a bit by having the amnesiac’s actua
 
 The amnesiac could be made more potent/less potent by changing the night the amnesiac gains their role. Examples could include: having it on the second night, the fourth night, the xth night (with x being the number of werewolves) etc...
  ## Use and balance
+The amnesiac is a way of making night active roles less powerful, as they have less opportunity to use their powers. Here is a rule of thumb for finding the value of an amnesiac. If the actual role is night active then value is of the actual role minus two (if the value of the actual role is positive) to a limit of a value of one  or plus two (if the value of the actual role is negative) to a limit of a value of minus one.
 ## Playing advice
 ## Villages used in
 ## Games used in

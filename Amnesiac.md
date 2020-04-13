@@ -26,6 +26,6 @@ Moderator: (On the third night) Amnesiac, open your eyes/ awake. This is your ro
 
 Moderator: Amnesiac shut your eyes/ go to sleep.
 ## Playing advice
-The amnesiac should attempt to survive until the 3rd night ,unless they know the game will not last that long,
+The amnesiac should attempt to survive until the 3rd night ,unless they know the game will not last that long, so they can find out their actual role. The amnesiac shouldn’t push too strongly to lynch werewolves, but neither should they strongly push to lynch villagers, to keep their options open when they get their actual role. The amnesiac should attempt to go under the radar, but how exactly they do this depends on the group they are playing in.
 ## Villages used in
 ## Games used in

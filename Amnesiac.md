@@ -21,8 +21,11 @@ The amnesiac is a way of making night active roles less powerful, as they have l
 The amnesiac isn’t compatible with some roles that will die or win before the third night. E.g [Tanner]() and [Old man](). If a moderator wants to include these as an amnesiac, they must change the rules
 ### Script
 Moderator: (On the third night) Amnesiac, open your eyes/ awake. This is your role. (Shows role card)
+
 (Amnesiac opens eyes and sees what the role is. They then nod to the moderator, signalling they know their new role.)
+
 Moderator: Amnesiac shut your eyes/ go to sleep.
 ## Playing advice
+The amnesiac should attempt to survive until the 3rd night ,unless they know the game will not last that long,
 ## Villages used in
 ## Games used in

@@ -13,6 +13,8 @@ These are pages that need sorting out:
 ## Roles
 ### A
 [Alignment changing roles](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)
+### I
+[Investigative roles](https://github.com/Airan303/werewolf-wiki/wiki/Investigative-roles)
 ### K
 [Killing roles](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
 ### N

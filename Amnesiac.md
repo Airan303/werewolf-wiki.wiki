@@ -6,7 +6,7 @@ Aliases | drunk
  Alignment  | [team good](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles) to any team 
  Seen to the seer as a werewolf? | Variable 
  Designer | Ted Alspach
- night active? | on the 3rd night
+ night active? | [on the 3rd night](https://github.com/Airan303/werewolf-wiki/wiki/Roles-active-on-the-3rd-night)
  Value | See use and balance below
  Role type | [power-gaining](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles), [alignment changing](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles), [passive](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
 ## Description 

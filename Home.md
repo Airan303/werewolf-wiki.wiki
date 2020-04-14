@@ -25,6 +25,8 @@ These are pages that need sorting out:
 [Passive roles](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
 
 [Power-gaining roles](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles)
+### R
+[Roles that are active on the third night](https://github.com/Airan303/werewolf-wiki/wiki/Roles-active-on-the-3rd-night)
 ### T
 [Team evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-evil-roles)
 

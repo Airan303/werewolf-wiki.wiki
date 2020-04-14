@@ -13,6 +13,8 @@ These are pages that need sorting out:
 ## Roles
 ### A
 [Alignment changing roles](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)
+
+[Aux. evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Aux.-Evil-roles)
 ### I
 [Investigative roles](https://github.com/Airan303/werewolf-wiki/wiki/Investigative-roles)
 ### K
@@ -24,6 +26,8 @@ These are pages that need sorting out:
 
 [Power-gaining roles](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles)
 ### T
+[Team evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-evil-roles)
+
 [Team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles)
 ### V
 [Voting roles](https://github.com/Airan303/werewolf-wiki/wiki/Voting-roles)

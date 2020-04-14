@@ -12,12 +12,17 @@ Aliases |
 ## Description
 
 Each night the angel of death wakes up. He picks a player. That player is the only one that can get eliminated in that night. The angel of death doesn’t know who the werewolves are and vice versa. He doesn’t count for werewolf parity.
-
+If the Angel of death dies, they must keep on picking a person each night and must stay with their eyes closed during the night. However, they cannot participate in the day and vote. They are dead for all intents and purposes. 
 ## Variations
 The angel of death could pick more than one player, which makes it easier for the werewolves to eliminate someone. The Angel of death could also know who the werewolves are, making the task significantly easier.
 ## Use and balance
-This role will usually negatively affect the werewolves.
+This role will usually negatively affect team evil but might also negatively affect team good in some ways if they have roles that can kill during the night. In order to make the Angel of death affect team evil less, the moderator should probably include team good roles that can kill in the night.
 ### Script
+Moderator: (Each night) Angel of death open your eyes/ awake. Who do you want to make vulnerable to eliminations?
+
+(Angel of death awakes and they silently point at a player to be vulnerable that night. The moderator confirms this.)
+
+Moderator: Angel of death close your eyes/ go to sleep.
 ## Playing advice
 ## Villages used in
 ## Games used in 

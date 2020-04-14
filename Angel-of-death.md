@@ -26,6 +26,14 @@ Moderator: (Each night) Angel of death open your eyes/ awake. Who do you want to
 
 Moderator: Angel of death close your eyes/ go to sleep.
 ## Playing advice
-The Angel of death should attempt to pick players
+The Angel of death should attempt to pick players that the werewolves will pick. This mainly depends on the players’ tendencies, but here are some general criteria for the Angel of death to pick:
+
+* The player most likely to be a powerful team good role.
+
+* The most veteran player.
+
+* A confirmed team good player.
+
+* The most annoying player.
 ## Villages used in
 ## Games used in 

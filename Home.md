@@ -21,6 +21,8 @@ These are pages that need sorting out:
 [Killing roles](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
 ### N
 [Negative utility roles](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
+
+[Night active roles](https://github.com/Airan303/werewolf-wiki/wiki/Night-active-roles)
 ### P
 [Passive roles](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
 

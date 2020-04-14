@@ -2,7 +2,7 @@
  Question | Answer
 --- | ---
 Aliases | fortune teller, cop, investigator, sheriff, commandant
- Alignment  | team good 
+ Alignment  | [team good](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles) 
  Seen to the seer as a werewolf? | no 
  Designer | Dimitri Davidoff/ Andrew Plotkin 
  night active? | yes

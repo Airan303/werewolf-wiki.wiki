@@ -21,6 +21,7 @@ These are pages that need sorting out:
 [Negative utility roles](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
 ### P
 [Passive roles](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
+
 [Power-gaining roles](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles)
 ### T
 [Team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles)

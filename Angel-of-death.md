@@ -15,6 +15,8 @@ Each night the angel of death wakes up. He picks a player. That player is the on
 If the Angel of death dies, they must keep on picking a person each night and must stay with their eyes closed during the night. However, they cannot participate in the day and vote. They are dead for all intents and purposes. 
 ## Variations
 The angel of death could pick more than one player, which makes it easier for the werewolves to eliminate someone. The Angel of death could also know who the werewolves are, making the task significantly easier.
+
+A more different variant could be that the Angel of death is on team good, effectively making them a powerful role.
 ## Use and balance
 This role will usually negatively affect team evil but might also negatively affect team good in some ways if they have roles that can kill during the night. In order to make the Angel of death affect team evil less, the moderator should probably include team good roles that can kill in the night.
 ### Script
@@ -24,5 +26,6 @@ Moderator: (Each night) Angel of death open your eyes/ awake. Who do you want to
 
 Moderator: Angel of death close your eyes/ go to sleep.
 ## Playing advice
+The Angel of death should attempt to pick players
 ## Villages used in
 ## Games used in 

@@ -8,4 +8,4 @@ Aliases |  Blacksmith
  Designer | Boardgamegeek user (The warp)
  night active? |  first night
  Value | +1 
- Role type | [voting](https://github.com/Airan303/werewolf-wiki/wiki/Voting-roles)
+ Role type | [voting](https://github.com/Airan303/werewolf-wiki/wiki/Voting-roles), [Passive](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)

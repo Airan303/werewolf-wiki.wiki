@@ -20,11 +20,11 @@ The amnesiac is a way of making night active roles less powerful, as they have l
 
 The amnesiac isn’t compatible with some roles that will die or win before the third night. E.g [Tanner](https://github.com/Airan303/werewolf-wiki/wiki/Tanner) and [Old man](https://github.com/Airan303/werewolf-wiki/wiki/Old-man). If a moderator wants to include these as an amnesiac, they must change the rules
 ### Script
-Moderator: (On the third night) Amnesiac, open your eyes/ awake. This is your role. (Shows role card)
+Moderator: (On the third night) Amnesiac, open your eyes. This is your role. (Shows role card)
 
 (Amnesiac opens eyes and sees what the role is. They then nod to the moderator, signalling they know their new role.)
 
-Moderator: Amnesiac shut your eyes/ go to sleep.
+Moderator: Amnesiac close your eyes.
 ## Playing advice
 The amnesiac should attempt to survive until the 3rd night ,unless they know the game will not last that long, so they can find out their actual role. The amnesiac shouldn’t push too strongly to lynch werewolves, but neither should they strongly push to lynch villagers, to keep their options open when they get their actual role. The amnesiac should attempt to go under the radar and be unobtrusive, but how exactly they do this depends on the group they are playing in.
 ## Villages used in

@@ -22,11 +22,11 @@ A more different variant could be that the Angel of death is on team good, effec
 ## Use and balance
 This role will usually negatively affect team evil but might also negatively affect team good in some ways if they have roles that can kill during the night. In order to make the Angel of death affect team evil less, the moderator should probably include team good roles that can kill in the night.
 ### Script
-Moderator: (Each night) Angel of death open your eyes/ awake. Who do you want to make vulnerable to eliminations?
+Moderator: (Each night) Angel of death open your eyes. Who do you want to make vulnerable to eliminations?
 
 (Angel of death awakes and they silently point at a player to be vulnerable that night. The moderator confirms this.)
 
-Moderator: Angel of death close your eyes/ go to sleep.
+Moderator: Angel of death close your eyes.
 ## Playing advice
 The Angel of death should attempt to pick players that the werewolves will pick. This mainly depends on the players’ tendencies, but here are some general criteria for the Angel of death to pick:
 

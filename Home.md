@@ -6,6 +6,8 @@ This wiki is for storing roles, villages, strategies, variations and played game
 These are pages that need sorting out:
 [Aphrodite](https://github.com/Airan303/werewolf-wiki/wiki/Aphrodite), [Augur](https://github.com/Airan303/werewolf-wiki/wiki/Augur), [Augur inverse](https://github.com/Airan303/werewolf-wiki/wiki/Augur-(inverse)), [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules), [seer](https://github.com/Airan303/werewolf-wiki/wiki/Seer),[villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf)
 ## Moderating articles and rules
+### P
+[Parity](https://github.com/Airan303/werewolf-wiki/wiki/Parity)
 ### R
 [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules)
 ## Glossary

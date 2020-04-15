@@ -36,5 +36,7 @@ The Angel of death should attempt to pick players that the werewolves will pick.
 * A confirmed team good player.
 
 * The most annoying player.
+
+The Angel of Death should also try to figure out who the werewolves are, so they can better anticipate the target of the werewolves.
 ## Villages used in
 ## Games used in 

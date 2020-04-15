@@ -11,7 +11,7 @@ Aliases |  Blacksmith
  Role type | [voting](https://github.com/Airan303/werewolf-wiki/wiki/Voting-roles), [Passive](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
 
 ## Description 
-Angry villager is a villager that cannot vote for no lynch or abstain from voting. If the angry villager breaks this rule, they are automatically eliminated by the moderator.
+Angry villager is a villager that cannot [vote for no lynch](https://github.com/Airan303/werewolf-wiki/wiki/Voting-for-no-lynch) or abstain from voting. If the angry villager breaks this rule, they are automatically eliminated by the moderator.
 ## Variants 
 A variant is that the angry villager could abstain, but not vote no lynch, or the other way round.
 ## Use and balance 

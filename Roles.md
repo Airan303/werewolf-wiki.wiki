@@ -7,6 +7,8 @@ A role is a specific ability/ character given to each player in a game of werewo
 [Alignment changing roles](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)
 
 [Aux. evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Aux.-Evil-roles)
+### F
+[First night active roles](https://github.com/Airan303/werewolf-wiki/wiki/First-night-active-roles)
 ### I
 [Investigative roles](https://github.com/Airan303/werewolf-wiki/wiki/Investigative-roles)
 ### K

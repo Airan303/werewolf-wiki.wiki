@@ -11,30 +11,7 @@ These are pages that need sorting out:
 ## Glossary
 [Glossary](https://github.com/Airan303/werewolf-wiki/wiki/Glossary)
 ## Roles
-### A
-[Alignment changing roles](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles)
 
-[Aux. evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Aux.-Evil-roles)
-### I
-[Investigative roles](https://github.com/Airan303/werewolf-wiki/wiki/Investigative-roles)
-### K
-[Killing roles](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
-### N
-[Negative utility roles](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
-
-[Night active roles](https://github.com/Airan303/werewolf-wiki/wiki/Night-active-roles)
-### P
-[Passive roles](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
-
-[Power-gaining roles](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles)
-### R
-[Roles that are active on the third night](https://github.com/Airan303/werewolf-wiki/wiki/Roles-active-on-the-3rd-night)
-### T
-[Team evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-evil-roles)
-
-[Team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles)
-### V
-[Voting roles](https://github.com/Airan303/werewolf-wiki/wiki/Voting-roles)
 
 ## Strategy
 ### M

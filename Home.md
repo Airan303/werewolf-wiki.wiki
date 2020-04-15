@@ -1,10 +1,10 @@
 # Welcome to the werewolf wiki!
 This wiki is all about the game werewolf, also known as mafia and town of Salem . I hope you enjoy werewolf, because if you don’t, you probably won’t go on this site again for the rest of your life!
 ## What is this wiki for?
-This wiki is for storing roles, villages, strategies, variations and played games of the game werewolf. For the rules, take a look at the rules page. For more info look at [this Wikipedia article ](https://en.m.wikipedia.org/wiki/Mafia_(party_game)).
+This wiki is for storing roles, villages, strategies, variations and played games of the game werewolf. If you don’t know much werewolf, take a look at the rules page. For more info look at [this Wikipedia article ](https://en.m.wikipedia.org/wiki/Mafia_(party_game)).
 ## Stub pages
 These are pages that need sorting out:
-[Angry villager](https://github.com/Airan303/werewolf-wiki/wiki/Angry-villager), [Aphrodite](https://github.com/Airan303/werewolf-wiki/wiki/Aphrodite), [Augur](https://github.com/Airan303/werewolf-wiki/wiki/Augur), [Augur inverse](https://github.com/Airan303/werewolf-wiki/wiki/Augur-(inverse)), [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules), [seer](https://github.com/Airan303/werewolf-wiki/wiki/Seer),[villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf)
+[Aphrodite](https://github.com/Airan303/werewolf-wiki/wiki/Aphrodite), [Augur](https://github.com/Airan303/werewolf-wiki/wiki/Augur), [Augur inverse](https://github.com/Airan303/werewolf-wiki/wiki/Augur-(inverse)), [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules), [seer](https://github.com/Airan303/werewolf-wiki/wiki/Seer),[villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf)
 ## Moderating articles and rules
 ### R
 [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules)

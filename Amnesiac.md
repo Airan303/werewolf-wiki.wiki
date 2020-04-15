@@ -10,7 +10,7 @@ Aliases | drunk
  Value | See use and balance below
  Role type | [power-gaining](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles), [alignment changing](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles), [passive](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
 ## Description 
-the amnesiac is a villager up to night 3 when he learns his real role (which is usually already known to the moderator). The amnesiac is seen by the seer as their actual role (the role they gain on the 3rd night). If the amnesiac dies, the moderator reveals their actual role.
+the amnesiac is a villager up to night 3 when he learns his real role (which is usually already known to the moderator). The amnesiac is seen by the [Investigative roles](https://github.com/Airan303/werewolf-wiki/wiki/Investigative-roles) as their actual role (the role they gain on the 3rd night). If the amnesiac dies, the moderator reveals their actual role.
 ## Variations
 The moderator could potentially mix it up a bit by having the amnesiac’s actual role randomly determined. The moderator would mix up a few cards, probably including a werewolf and randomly pick one. This should be done pre game so the moderator can tell the seer what the amnesiac’s actual role.
 
@@ -26,6 +26,6 @@ Moderator: (On the third night) Amnesiac, open your eyes/ awake. This is your ro
 
 Moderator: Amnesiac shut your eyes/ go to sleep.
 ## Playing advice
-The amnesiac should attempt to survive until the 3rd night ,unless they know the game will not last that long, so they can find out their actual role. The amnesiac shouldn’t push too strongly to lynch werewolves, but neither should they strongly push to lynch villagers, to keep their options open when they get their actual role. The amnesiac should attempt to go under the radar, but how exactly they do this depends on the group they are playing in.
+The amnesiac should attempt to survive until the 3rd night ,unless they know the game will not last that long, so they can find out their actual role. The amnesiac shouldn’t push too strongly to lynch werewolves, but neither should they strongly push to lynch villagers, to keep their options open when they get their actual role. The amnesiac should attempt to go under the radar and be unobtrusive, but how exactly they do this depends on the group they are playing in.
 ## Villages used in
 ## Games used in

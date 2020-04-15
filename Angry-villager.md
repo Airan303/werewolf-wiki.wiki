@@ -17,6 +17,11 @@ A variant is that the angry villager could abstain, but not vote no lynch, or th
 ## Use and balance 
 Most of the time, this will not affect a player, as players don’t often abstain or vote no lynch. Some of its power derives from being a [Named villager](https://github.com/Airan303/werewolf-wiki/wiki/Named-villager). It’s restriction is most likely felt at [MyLo](https://github.com/Airan303/werewolf-wiki/wiki/MyLo) where it is advisable for [team good](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles) to have no lynch.
 ### Script 
+Moderator: (first night) Angry villager, open your eyes so I know who you are.
+
+(Angry villager opens their eyes. The moderator remembers/notes down who the angry villager is.)
+
+Moderator: Angry villager, close your eyes.
 ## Play advice 
 ## Villages used in 
 ## Games used in 

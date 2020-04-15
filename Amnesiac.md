@@ -18,7 +18,7 @@ The amnesiac could be made more potent/less potent by changing the night the amn
  ## Use and balance
 The amnesiac is a way of making night active roles less powerful, as they have less opportunity to use their powers. Here is a rule of thumb for finding the value of an amnesiac. If the actual role is night active then value is of the actual role minus two (if the value of the actual role is positive) to a limit of a value of one  or plus two (if the value of the actual role is negative) to a limit of a value of minus one.
 
-The amnesiac isn’t compatible with some roles that will die or win before the third night. E.g [Tanner]() and [Old man](). If a moderator wants to include these as an amnesiac, they must change the rules
+The amnesiac isn’t compatible with some roles that will die or win before the third night. E.g [Tanner](https://github.com/Airan303/werewolf-wiki/wiki/Tanner) and [Old man](https://github.com/Airan303/werewolf-wiki/wiki/Old-man). If a moderator wants to include these as an amnesiac, they must change the rules
 ### Script
 Moderator: (On the third night) Amnesiac, open your eyes/ awake. This is your role. (Shows role card)
 

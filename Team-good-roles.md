@@ -1,5 +1,5 @@
 # Description 
-These are roles that are on the side of the village. Team good is often the informed majority.
+These are roles that are on the side of the village. Team good is often the uninformed majority.
 ### A
 [Amnesiac](https://github.com/Airan303/werewolf-wiki/wiki/Amnesiac), starts on team good.
 

@@ -12,8 +12,9 @@ Aliases |
 
 ## Description
 
-Each night the angel of death wakes up. He picks a player. That player is the only one that can get eliminated in that night. The angel of death doesn’t know who the werewolves are and vice versa. He doesn’t count for werewolf parity.
-If the Angel of death dies, they must keep on picking a person each night and must stay with their eyes closed during the night. However, they cannot participate in the day and vote. They are dead for all intents and purposes. 
+Each night the angel of death wakes up. He picks a player. That player is the only one that can get eliminated in that night. The angel of death doesn’t know who the werewolves are and vice versa. He doesn’t count for werewolf [parity](https://github.com/Airan303/werewolf-wiki/wiki/Parity).
+
+If the Angel of death dies, they must keep on picking a person each night and must stay with their eyes closed during the night. However, they cannot participate in the day and vote. When this happens, they are dead for all intents and purposes. 
 ## Variations
 The angel of death could pick more than one player, which makes it easier for the werewolves to eliminate someone. The Angel of death could also know who the werewolves are, making the task significantly easier.
 

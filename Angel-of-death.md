@@ -2,12 +2,12 @@ _’Death is inevitable’_
 
 Question | Answer
 --- | ---
-Aliases | 
+Aliases | N/A
  Alignment  | [team evil](https://github.com/Airan303/werewolf-wiki/wiki/Team-evil-roles), [aux. evil](https://github.com/Airan303/werewolf-wiki/wiki/Aux.-Evil-roles)
  Seen to the seer as a werewolf? | no
  Designer | Boardgamegeek user
  night active? | [yes](https://github.com/Airan303/werewolf-wiki/wiki/Night-active-roles)
- Value | 
+ Value | ???
  Role type | [killing](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles), [negative utility](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
 
 ## Description

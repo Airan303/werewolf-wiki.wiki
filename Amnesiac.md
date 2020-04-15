@@ -10,7 +10,7 @@ Aliases | drunk
  Value | See use and balance below
  Role type | [power-gaining](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles), [alignment changing](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles), [passive](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
 ## Description 
-the amnesiac is a villager up to night 3 when he learns his real role (which is usually already known to the moderator). The amnesiac is seen by the seer as their actual role (the role they gain on the 3rd night).
+the amnesiac is a villager up to night 3 when he learns his real role (which is usually already known to the moderator). The amnesiac is seen by the seer as their actual role (the role they gain on the 3rd night). If the amnesiac dies, the moderator reveals their actual role.
 ## Variations
 The moderator could potentially mix it up a bit by having the amnesiac’s actual role randomly determined. The moderator would mix up a few cards, probably including a werewolf and randomly pick one. This should be done pre game so the moderator can tell the seer what the amnesiac’s actual role.
 

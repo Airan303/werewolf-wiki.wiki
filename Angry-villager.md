@@ -25,6 +25,6 @@ Moderator: (first night) Angry villager, open your eyes so I know who you are.
 
 Moderator: Angry villager, close your eyes.
 ## Play advice 
-A player with this role must ruthlessly prioritise and use strategy when being forced to vote. If they wanted to abstain, they might vote for a player they think will get the minority of votes.
+A player with this role must ruthlessly prioritise and use strategy when being forced to vote. If they wanted to abstain, they might vote for a player they think will get the minority of votes. However, if they want no lynch, it is not as simple. They are forced to pick to lynch the player who they assume will have the least loss on the village team, based on the player’s estimated role and their experience.
 ## Villages used in 
 ## Games used in 

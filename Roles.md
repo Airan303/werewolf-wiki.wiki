@@ -21,12 +21,13 @@ A role is a specific ability/ character given to each player in a game of werewo
 [Passive roles](https://github.com/Airan303/werewolf-wiki/wiki/Passive-roles)
 
 [Power-gaining roles](https://github.com/Airan303/werewolf-wiki/wiki/Power-gaining-roles)
-### R
-[Roles that are active on the third night](https://github.com/Airan303/werewolf-wiki/wiki/Roles-active-on-the-3rd-night)
+
 ### T
 [Team evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-evil-roles)
 
 [Team good roles](https://github.com/Airan303/werewolf-wiki/wiki/Team-good-roles)
+
+[Third night active roles](https://github.com/Airan303/werewolf-wiki/wiki/Third-night-active-roles)
 ### V
 [Voting roles](https://github.com/Airan303/werewolf-wiki/wiki/Voting-roles)
 

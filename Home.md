@@ -11,7 +11,7 @@ These are pages that need sorting out:
 ## Glossary
 [Glossary](https://github.com/Airan303/werewolf-wiki/wiki/Glossary)
 ## Roles
-
+[Roles](https://github.com/Airan303/werewolf-wiki/wiki/Roles)
 
 ## Strategy
 ### M

@@ -15,6 +15,7 @@ On the first night, Aphrodite picks one distinct (ie: not joined to other pairs)
 ## Variants
 If all pairs of lovers die, Aphrodite could become a [villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), or potentially a [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf) or a [Traitor](https://github.com/Airan303/werewolf-wiki/wiki/Traitor).
 ## Use and balance
+Aphrodite will increase the death count by a lot, although Aphrodite is trying to make sure they don’t 
 ### Script
 ## Play advice
 ## Villages used in

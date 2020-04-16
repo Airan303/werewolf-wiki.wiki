@@ -8,10 +8,7 @@ These are pages that need sorting out:
 ## Pages that need to be made
 [Moderating articles and rules](https://github.com/Airan303/werewolf-wiki/wiki/Moderating-articles-and-rules), [Tanner](https://github.com/Airan303/werewolf-wiki/wiki/Tanner), [Old man](https://github.com/Airan303/werewolf-wiki/wiki/Old-man), [Voting for no lynch](https://github.com/Airan303/werewolf-wiki/wiki/Voting-for-no-lynch), [Named villager](https://github.com/Airan303/werewolf-wiki/wiki/Named-villager), [Nomination voting method](https://github.com/Airan303/werewolf-wiki/wiki/Nomination-voting-method), [Village idiot (nomination method)](https://github.com/Airan303/werewolf-wiki/wiki/Village-idiot-(nomination-method)), [Total elimination](https://github.com/Airan303/werewolf-wiki/wiki/Total-elimination), [Max. Evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Max.-evil-roles)
 ## Moderating articles and rules
-### P
-[Parity](https://github.com/Airan303/werewolf-wiki/wiki/Parity)
-### R
-[Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules)
+[Moderating articles and rules](https://github.com/Airan303/werewolf-wiki/wiki/Moderating-articles-and-rules)
 ## Glossary
 [Glossary](https://github.com/Airan303/werewolf-wiki/wiki/Glossary)
 ## Roles

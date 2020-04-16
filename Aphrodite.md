@@ -32,5 +32,7 @@ Moderator: Aphrodite, shut your eyes.
 (Moderator wakes up each lover pair separately.)
 ## Play advice
 Aphrodite should put the lover’s survival over their own, as they can win even if they are dead. [Claiming](https://github.com/Airan303/werewolf-wiki/wiki/Claim) to be an [investigative role](https://github.com/Airan303/werewolf-wiki/wiki/Investigative-roles) and saying that the lovers aren’t werewolves might work, but if the player with that role might [counterclaim](https://github.com/Airan303/werewolf-wiki/wiki/Counterclaim) so it is advisable this is used as a last resort.
+
+Another way would be to hint to be an investigative role, rather than claiming it. Unless there is one investigative role in the game, no-one will be able to counterclaim but your advice will still be taken.
 ## Villages used in
 ## Games used in

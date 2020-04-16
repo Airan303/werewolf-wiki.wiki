@@ -3,6 +3,7 @@ This is a collection of rules and moderator guidelines for those getting started
 ## Page types
 ### W
 [Win conditions](https://github.com/Airan303/werewolf-wiki/wiki/Win-conditions)
+## Pages
 
 ### P
 [Parity](https://github.com/Airan303/werewolf-wiki/wiki/Parity)

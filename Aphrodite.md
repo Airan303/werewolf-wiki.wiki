@@ -17,6 +17,17 @@ If all pairs of lovers die, Aphrodite could become a [villager](https://github.c
 ## Use and balance
 The lovers will increase the death count by a lot, although Aphrodite is trying to make sure the lovers don’t die. Obviously, Aphrodite cannot be used in games with a player count of less than six.
 ### Script
+Moderator: (first night) Aphrodite, open your eyes. Pick one pair of lovers for every six players.
+
+(Aphrodite opens their eyes and picks the lovers.)
+
+Moderator: (to all players) If I tap you once, you are lover pair A, if I tap you twice you are lover pair B etc...
+
+(Moderator taps the lovers)
+
+Moderator: Aphrodite, shut your eyes.
+
+(Moderator wakes up each lover pair separately)
 ## Play advice
 ## Villages used in
 ## Games used in

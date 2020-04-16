@@ -6,7 +6,7 @@ This wiki is for storing roles, villages, strategies, variations and played game
 These are pages that need sorting out:
 [Augur](https://github.com/Airan303/werewolf-wiki/wiki/Augur), [Augur inverse](https://github.com/Airan303/werewolf-wiki/wiki/Augur-(inverse)), [Rules](https://github.com/Airan303/werewolf-wiki/wiki/Rules), [seer](https://github.com/Airan303/werewolf-wiki/wiki/Seer),[villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf)
 ## Pages that need to be made:
-[Tanner](https://github.com/Airan303/werewolf-wiki/wiki/Tanner), [Old man](https://github.com/Airan303/werewolf-wiki/wiki/Old-man), [Voting for no lynch](https://github.com/Airan303/werewolf-wiki/wiki/Voting-for-no-lynch), [Named villager](https://github.com/Airan303/werewolf-wiki/wiki/Named-villager), [Nomination voting method](https://github.com/Airan303/werewolf-wiki/wiki/Nomination-voting-method), [Village idiot (nomination method)](https://github.com/Airan303/werewolf-wiki/wiki/Village-idiot-(nomination-method)), [Total elimination](https://github.com/Airan303/werewolf-wiki/wiki/Total-elimination), [Max. Evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Max.-evil-roles), [Lovers](https://github.com/Airan303/werewolf-wiki/wiki/Lovers), [Traitor](https://github.com/Airan303/werewolf-wiki/wiki/Traitor), [Cupid](https://github.com/Airan303/werewolf-wiki/wiki/Cupid), [Claim](https://github.com/Airan303/werewolf-wiki/wiki/Claim), [Counterclaim](https://github.com/Airan303/werewolf-wiki/wiki/Counterclaim)
+[Tanner](https://github.com/Airan303/werewolf-wiki/wiki/Tanner), [Old man](https://github.com/Airan303/werewolf-wiki/wiki/Old-man), [Voting for no lynch](https://github.com/Airan303/werewolf-wiki/wiki/Voting-for-no-lynch), [Named villager](https://github.com/Airan303/werewolf-wiki/wiki/Named-villager), [Nomination voting method](https://github.com/Airan303/werewolf-wiki/wiki/Nomination-voting-method), [Village idiot (nomination method)](https://github.com/Airan303/werewolf-wiki/wiki/Village-idiot-(nomination-method)), [Total elimination](https://github.com/Airan303/werewolf-wiki/wiki/Total-elimination), [Max. Evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Max.-evil-roles), [Lovers](https://github.com/Airan303/werewolf-wiki/wiki/Lovers), [Traitor](https://github.com/Airan303/werewolf-wiki/wiki/Traitor), [Cupid](https://github.com/Airan303/werewolf-wiki/wiki/Cupid), [Counterclaim](https://github.com/Airan303/werewolf-wiki/wiki/Counterclaim)
 ## Moderating articles and rules
 [Moderating articles and rules](https://github.com/Airan303/werewolf-wiki/wiki/Moderating-articles-and-rules)
 ## Glossary
@@ -15,6 +15,8 @@ These are pages that need sorting out:
 [Roles](https://github.com/Airan303/werewolf-wiki/wiki/Roles)
 
 ## Strategy
+### C
+[Claim](https://github.com/Airan303/werewolf-wiki/wiki/Claim)
 ### M
 [Massclaim](https://github.com/Airan303/werewolf-wiki/wiki/Massclaiming)
 

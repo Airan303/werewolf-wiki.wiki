@@ -11,11 +11,11 @@ Aliases |
  Role type | [alignment changing](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles), [killing](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
 
 ## Description 
-On the first night, Aphrodite picks one distinct (ie: not joined to other pairs) pair of [lovers](https://github.com/Airan303/werewolf-wiki/wiki/Lovers) per every six players. Aphrodite wins if any pair of lovers survives until the end of the game, even if Aphrodite is dead. If all pairs of lovers die, Aphrodite dies.
+On the first night, Aphrodite picks one distinct (ie: not joined to other pairs) pair of [lovers](https://github.com/Airan303/werewolf-wiki/wiki/Lovers) per every six players. Aphrodite wins if any pair of lovers survives until the end of the game, even if Aphrodite is dead. If all pairs of lovers die, Aphrodite dies. Aphrodite wins along with the lovers ie: they share the victory. Otherwise, the lovers will have no chance of winning.
 ## Variants
 If all pairs of lovers die, Aphrodite could become a [villager](https://github.com/Airan303/werewolf-wiki/wiki/Villager), or potentially a [werewolf](https://github.com/Airan303/werewolf-wiki/wiki/Werewolf) or a [Traitor](https://github.com/Airan303/werewolf-wiki/wiki/Traitor).
 ## Use and balance
-The lovers will increase the death count by a lot, although Aphrodite is trying to make sure the lovers don’t die. Obviously, Aphrodite cannot be used in games with a player count of less than six.
+The lovers will increase the death count by a lot, although Aphrodite is trying to make sure the lovers don’t die. Obviously, Aphrodite cannot be used in games with a player count of less than six. Aphrodite “piggybacks” the lovers’ win, as Aphrodite wins with the lovers.
 
 Aphrodite is essentially a [Cupid](https://github.com/Airan303/werewolf-wiki/wiki/Cupid) that is neutral and able to pick more lovers.
 ### Script

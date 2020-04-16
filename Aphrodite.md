@@ -11,6 +11,7 @@ Aliases |
  Role type | [alignment changing](https://github.com/Airan303/werewolf-wiki/wiki/Alignment-changing-roles), [killing](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
 
 ## Description 
+On the first night, Aphrodite picks one distinct (ie: not joined to other pairs) pair of [lovers](https://github.com/Airan303/werewolf-wiki/wiki/Lovers) per every six players. Aphrodite wins if 
 ## Variants
 ## Use and balance
 ### Script

@@ -1,5 +1,5 @@
 # Description 
-Parity is a game state in which the number of werewolves is equal to the number of non-werewolves. At this point, the werewolves have won the game, unless the game is using other victory conditions for the teams.
+Parity is a game state in which the number of werewolves is equal to the number of non-werewolves. At this point, the werewolves have won the game, unless the game is using other [win conditions](https://github.com/Airan303/werewolf-wiki/wiki/Win-conditions) for the teams.
 
 ## Pros and cons of using parity as a victory condition for werewolves 
 

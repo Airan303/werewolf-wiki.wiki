@@ -14,7 +14,7 @@ These are pages that need sorting out:
 ## Roles
 [Roles](https://github.com/Airan303/werewolf-wiki/wiki/Roles)
 
-## Strategy
+## Strategy and tactics
 ### C
 [Claim](https://github.com/Airan303/werewolf-wiki/wiki/Claim)
 ### M

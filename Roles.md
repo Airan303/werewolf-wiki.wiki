@@ -13,6 +13,8 @@ A role is a specific ability/ character given to each player in a game of werewo
 [Investigative roles](https://github.com/Airan303/werewolf-wiki/wiki/Investigative-roles)
 ### K
 [Killing roles](https://github.com/Airan303/werewolf-wiki/wiki/Killing-roles)
+### M
+[Max. evil roles](https://github.com/Airan303/werewolf-wiki/wiki/Max.-evil-roles)
 ### N
 [Negative utility roles](https://github.com/Airan303/werewolf-wiki/wiki/Negative-utility-roles)
 
